@@ -1,0 +1,24 @@
+﻿# CODEOWNERS
+# These users/teams will be requested for review when someone opens a PR modifying these files.
+
+# Global owners
+* @RasimAghayev
+
+# Documentation
+/docs/ @RasimAghayev
+README.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+
+# Configuration
+.github/ @RasimAghayev
+*.yml @RasimAghayev
+*.yaml @RasimAghayev
+
+# Source code (adjust paths based on project structure)
+# src/ @RasimAghayev
+# lib/ @RasimAghayev
+# circuit-breaker-python/ @RasimAghayev
+
+# Security
+SECURITY.md @RasimAghayev
