@@ -11,6 +11,7 @@ updates:
       day: "monday"
       time: "09:00"
       timezone: "UTC"
+    cooldown: { default-days: 7 }   # supply-chain: skip versions younger than 7 days (security updates bypass it)
     target-branch: "preview"
     open-pull-requests-limit: 10
     labels:
@@ -36,6 +37,7 @@ updates:
       day: "monday"
       time: "09:00"
       timezone: "UTC"
+    cooldown: { default-days: 7 }   # supply-chain: skip versions younger than 7 days (security updates bypass it)
     target-branch: "preview"
     open-pull-requests-limit: 10
     labels:
