@@ -1,29 +1,24 @@
-﻿stages:
-  - install
+stages:
   - test
   - lint
   - validate
 
-install:
-  image: python:3.12-slim
-  script:
-    - pip install -r requirements.txt 2>/dev/null || echo "no requirements.txt"
-
 test:
-  image: python:3.12-slim
-  needs: ["install"]
+  stage: test
+  image: python:3.15-slim
   script:
-    - python -m pytest 2>/dev/null || echo "no tests"
-  allow_failure: true
+    - pip install -r requirements.txt
+    - python -m pytest
 
 lint:
-  image: python:3.12-slim
-  needs: ["install"]
+  stage: lint
+  image: python:3.15-slim
   script:
-    - python -m flake8 . 2>/dev/null || echo "lint skipped"
-  allow_failure: true
+    - pip install -r requirements.txt
+    - python -m flake8 .
 
 validate:
+  stage: validate
   image: alpine:3.20
   script:
     - echo CI_VALIDATION_OK
